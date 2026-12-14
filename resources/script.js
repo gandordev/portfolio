@@ -7,7 +7,7 @@ async function getProjects() {
     let data = null;
 
     try {
-        const res = await fetch("./out/repos.json", { cache: "no-store" });
+        const res = await fetch("./repos.json", { cache: "no-store" });
         if (!res.ok) {
             throw new Error(`${res.status}: No repos found`);
         }
