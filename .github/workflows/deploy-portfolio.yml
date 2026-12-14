@@ -44,6 +44,15 @@ jobs:
           GH_REPOS_OUTPUT_FILE: "repos.json"
         run: node resources/index.mjs
 
+      - name: Verify generated files
+        run: |
+          echo "Current directory:"
+          pwd
+          echo "Generated repos.json:"
+          ls -lh repos.json
+          echo "Portfolio files:"
+          ls -la
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
