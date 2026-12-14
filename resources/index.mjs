@@ -70,7 +70,7 @@ const output = {
   repos
 };
 
-const resolvedPath = path.resolve(process.cwd(), "out", outputFile);
+const resolvedPath = path.resolve(process.cwd(), outputFile);
 await fs.mkdir(path.dirname(resolvedPath), { recursive: true });
 await fs.writeFile(resolvedPath, `${JSON.stringify(output, null, 2)}\n`, "utf8");
 
